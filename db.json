@@ -1,0 +1,446 @@
+{
+  "blogs": [
+    {
+      "id": "blog-1",
+      "title": "Introduction to React 19",
+      "slug": "introduction-to-react-19",
+      "author": "John Doe",
+      "category": "React",
+      "description": "A practical look at introduction to react 19, with real examples and lessons learned from production apps.",
+      "content": "Introduction to React 19 is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how John approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog1/800/500",
+      "publishDate": "2026-02-04",
+      "status": "Published",
+      "tags": [
+        "React",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 7,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-2",
+      "title": "Mastering Redux Toolkit in 2026",
+      "slug": "mastering-redux-toolkit-in-2026",
+      "author": "Ava Martinez",
+      "category": "React",
+      "description": "A practical look at mastering redux toolkit in 2026, with real examples and lessons learned from production apps.",
+      "content": "Mastering Redux Toolkit in 2026 is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Ava approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog2/800/500",
+      "publishDate": "2026-03-07",
+      "status": "Published",
+      "tags": [
+        "React",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 14,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-3",
+      "title": "Understanding the Virtual DOM",
+      "slug": "understanding-the-virtual-dom",
+      "author": "Liam Chen",
+      "category": "React",
+      "description": "A practical look at understanding the virtual dom, with real examples and lessons learned from production apps.",
+      "content": "Understanding the Virtual DOM is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Liam approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog3/800/500",
+      "publishDate": "2026-04-10",
+      "status": "Draft",
+      "tags": [
+        "React",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 21,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-4",
+      "title": "Async/Await Patterns You Should Know",
+      "slug": "async-await-patterns-you-should-know",
+      "author": "Priya Nair",
+      "category": "JavaScript",
+      "description": "A practical look at async/await patterns you should know, with real examples and lessons learned from production apps.",
+      "content": "Async/Await Patterns You Should Know is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Priya approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog4/800/500",
+      "publishDate": "2026-05-13",
+      "status": "Published",
+      "tags": [
+        "JavaScript",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 28,
+      "bookmarked": true
+    },
+    {
+      "id": "blog-5",
+      "title": "A Practical Guide to Closures",
+      "slug": "a-practical-guide-to-closures",
+      "author": "Noah Kim",
+      "category": "JavaScript",
+      "description": "A practical look at a practical guide to closures, with real examples and lessons learned from production apps.",
+      "content": "A Practical Guide to Closures is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Noah approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog5/800/500",
+      "publishDate": "2026-06-16",
+      "status": "Published",
+      "tags": [
+        "JavaScript",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": true,
+      "likes": 35,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-6",
+      "title": "ES2026 Features Worth Learning",
+      "slug": "es2026-features-worth-learning",
+      "author": "Sofia Rossi",
+      "category": "JavaScript",
+      "description": "A practical look at es2026 features worth learning, with real examples and lessons learned from production apps.",
+      "content": "ES2026 Features Worth Learning is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Sofia approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog6/800/500",
+      "publishDate": "2026-07-19",
+      "status": "Published",
+      "tags": [
+        "JavaScript",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 42,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-7",
+      "title": "Building Layouts with CSS Grid",
+      "slug": "building-layouts-with-css-grid",
+      "author": "Mia Johnson",
+      "category": "CSS & Design",
+      "description": "A practical look at building layouts with css grid, with real examples and lessons learned from production apps.",
+      "content": "Building Layouts with CSS Grid is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Mia approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog7/800/500",
+      "publishDate": "2026-08-22",
+      "status": "Draft",
+      "tags": [
+        "CSS",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 49,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-8",
+      "title": "A Gentle Introduction to Design Tokens",
+      "slug": "a-gentle-introduction-to-design-tokens",
+      "author": "Ethan Brooks",
+      "category": "CSS & Design",
+      "description": "A practical look at a gentle introduction to design tokens, with real examples and lessons learned from production apps.",
+      "content": "A Gentle Introduction to Design Tokens is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Ethan approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog8/800/500",
+      "publishDate": "2026-09-25",
+      "status": "Published",
+      "tags": [
+        "CSS",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 56,
+      "bookmarked": true
+    },
+    {
+      "id": "blog-9",
+      "title": "Dark Mode Done Right",
+      "slug": "dark-mode-done-right",
+      "author": "Grace Park",
+      "category": "CSS & Design",
+      "description": "A practical look at dark mode done right, with real examples and lessons learned from production apps.",
+      "content": "Dark Mode Done Right is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Grace approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog9/800/500",
+      "publishDate": "2026-10-28",
+      "status": "Published",
+      "tags": [
+        "CSS",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 63,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-10",
+      "title": "Designing REST APIs That Scale",
+      "slug": "designing-rest-apis-that-scale",
+      "author": "Daniel Wright",
+      "category": "Backend",
+      "description": "A practical look at designing rest apis that scale, with real examples and lessons learned from production apps.",
+      "content": "Designing REST APIs That Scale is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Daniel approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog10/800/500",
+      "publishDate": "2026-11-03",
+      "status": "Published",
+      "tags": [
+        "Backend",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": true,
+      "likes": 70,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-11",
+      "title": "Node.js Performance Tuning",
+      "slug": "node.js-performance-tuning",
+      "author": "Isabella Costa",
+      "category": "Backend",
+      "description": "A practical look at node.js performance tuning, with real examples and lessons learned from production apps.",
+      "content": "Node.js Performance Tuning is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Isabella approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog11/800/500",
+      "publishDate": "2026-12-06",
+      "status": "Draft",
+      "tags": [
+        "Backend",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 77,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-12",
+      "title": "An Introduction to JSON Server",
+      "slug": "an-introduction-to-json-server",
+      "author": "Oliver Smith",
+      "category": "Backend",
+      "description": "A practical look at an introduction to json server, with real examples and lessons learned from production apps.",
+      "content": "An Introduction to JSON Server is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Oliver approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog12/800/500",
+      "publishDate": "2026-01-09",
+      "status": "Published",
+      "tags": [
+        "Backend",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 84,
+      "bookmarked": true
+    },
+    {
+      "id": "blog-13",
+      "title": "Zero Downtime Deployments Explained",
+      "slug": "zero-downtime-deployments-explained",
+      "author": "Emma Wilson",
+      "category": "DevOps",
+      "description": "A practical look at zero downtime deployments explained, with real examples and lessons learned from production apps.",
+      "content": "Zero Downtime Deployments Explained is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Emma approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog13/800/500",
+      "publishDate": "2026-02-12",
+      "status": "Published",
+      "tags": [
+        "DevOps",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 91,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-14",
+      "title": "CI/CD Pipelines for Frontend Teams",
+      "slug": "ci-cd-pipelines-for-frontend-teams",
+      "author": "Lucas Silva",
+      "category": "DevOps",
+      "description": "A practical look at ci/cd pipelines for frontend teams, with real examples and lessons learned from production apps.",
+      "content": "CI/CD Pipelines for Frontend Teams is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Lucas approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog14/800/500",
+      "publishDate": "2026-03-15",
+      "status": "Published",
+      "tags": [
+        "DevOps",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 98,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-15",
+      "title": "Docker for Frontend Developers",
+      "slug": "docker-for-frontend-developers",
+      "author": "Chloe Davis",
+      "category": "DevOps",
+      "description": "A practical look at docker for frontend developers, with real examples and lessons learned from production apps.",
+      "content": "Docker for Frontend Developers is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Chloe approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog15/800/500",
+      "publishDate": "2026-04-18",
+      "status": "Draft",
+      "tags": [
+        "DevOps",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": true,
+      "likes": 105,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-16",
+      "title": "Navigating Your First Dev Job",
+      "slug": "navigating-your-first-dev-job",
+      "author": "Ryan Patel",
+      "category": "Career",
+      "description": "A practical look at navigating your first dev job, with real examples and lessons learned from production apps.",
+      "content": "Navigating Your First Dev Job is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Ryan approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog16/800/500",
+      "publishDate": "2026-05-21",
+      "status": "Published",
+      "tags": [
+        "Career",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 112,
+      "bookmarked": true
+    },
+    {
+      "id": "blog-17",
+      "title": "How to Prepare for Technical Interviews",
+      "slug": "how-to-prepare-for-technical-interviews",
+      "author": "Zoe Anderson",
+      "category": "Career",
+      "description": "A practical look at how to prepare for technical interviews, with real examples and lessons learned from production apps.",
+      "content": "How to Prepare for Technical Interviews is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Zoe approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog17/800/500",
+      "publishDate": "2026-06-24",
+      "status": "Published",
+      "tags": [
+        "Career",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 119,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-18",
+      "title": "Vite vs Webpack: A 2026 Comparison",
+      "slug": "vite-vs-webpack-a-2026-comparison",
+      "author": "Ben Harris",
+      "category": "Tooling",
+      "description": "A practical look at vite vs webpack: a 2026 comparison, with real examples and lessons learned from production apps.",
+      "content": "Vite vs Webpack: A 2026 Comparison is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Ben approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog18/800/500",
+      "publishDate": "2026-07-27",
+      "status": "Published",
+      "tags": [
+        "Tooling",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 6,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-19",
+      "title": "Supercharge Your Editor with Extensions",
+      "slug": "supercharge-your-editor-with-extensions",
+      "author": "Nora Lee",
+      "category": "Tooling",
+      "description": "A practical look at supercharge your editor with extensions, with real examples and lessons learned from production apps.",
+      "content": "Supercharge Your Editor with Extensions is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Nora approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog19/800/500",
+      "publishDate": "2026-08-02",
+      "status": "Draft",
+      "tags": [
+        "Tooling",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": false,
+      "likes": 13,
+      "bookmarked": false
+    },
+    {
+      "id": "blog-20",
+      "title": "Bringing AI Features into Your React App",
+      "slug": "bringing-ai-features-into-your-react-app",
+      "author": "Adam Turner",
+      "category": "AI & ML",
+      "description": "A practical look at bringing ai features into your react app, with real examples and lessons learned from production apps.",
+      "content": "Bringing AI Features into Your React App is one of those topics that sounds simple until you actually sit down to use it in a real project. In this article we walk through the core concepts, common pitfalls, and a set of practical patterns you can apply immediately.\n\nWe start with the fundamentals, build a small working example, and then explore how Adam approaches this in production systems. By the end, you should have a clear mental model along with a checklist you can refer back to on your next project.\n\nAs always, the goal isn't to memorize syntax, but to understand the trade-offs so you can make good decisions on your own projects.",
+      "image": "https://picsum.photos/seed/blog20/800/500",
+      "publishDate": "2026-09-05",
+      "status": "Published",
+      "tags": [
+        "AI",
+        "Web Development",
+        "Tutorial"
+      ],
+      "featured": true,
+      "likes": 20,
+      "bookmarked": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "React",
+      "description": "Tutorials, patterns and deep dives into the React ecosystem."
+    },
+    {
+      "id": "cat-2",
+      "name": "JavaScript",
+      "description": "Core language features, tricks and best practices."
+    },
+    {
+      "id": "cat-3",
+      "name": "CSS & Design",
+      "description": "Styling, layout systems and visual design for the web."
+    },
+    {
+      "id": "cat-4",
+      "name": "Backend",
+      "description": "APIs, databases and server-side architecture."
+    },
+    {
+      "id": "cat-5",
+      "name": "DevOps",
+      "description": "Deployment, CI/CD and infrastructure for web apps."
+    },
+    {
+      "id": "cat-6",
+      "name": "Career",
+      "description": "Interviews, growth and life as a software developer."
+    },
+    {
+      "id": "cat-7",
+      "name": "Tooling",
+      "description": "Build tools, editors and developer productivity."
+    },
+    {
+      "id": "cat-8",
+      "name": "AI & ML",
+      "description": "Applying machine learning in everyday products."
+    }
+  ]
+}

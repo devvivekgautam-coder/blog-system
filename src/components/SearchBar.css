@@ -1,0 +1,27 @@
+.search-bar {
+  position: relative;
+  flex: 1;
+  min-width: 220px;
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  transform: translateY(-50%);
+  color: var(--color-muted);
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 13px 16px 13px 42px;
+  border-radius: 999px;
+  border: 1px solid var(--color-sand-line);
+  background: var(--color-paper-raised);
+  color: var(--color-ink);
+  font-size: 0.94rem;
+}
+
+.search-bar input:focus {
+  border-color: var(--color-coral);
+}

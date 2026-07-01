@@ -1,0 +1,15 @@
+.blog-form {
+  max-width: 780px;
+}
+
+.blog-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 24px;
+}
+
+@media (max-width: 640px) {
+  .blog-form-grid {
+    grid-template-columns: 1fr;
+  }
+}

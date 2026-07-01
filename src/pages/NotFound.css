@@ -1,0 +1,41 @@
+.not-found {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.not-found-code {
+  font-family: var(--font-display);
+  font-size: 6rem;
+  font-weight: 700;
+  color: var(--color-sand-line);
+  line-height: 1;
+}
+
+.not-found-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--color-sand);
+  color: var(--color-coral);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin: 20px 0;
+}
+
+.not-found h1 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.not-found p {
+  color: var(--color-muted);
+  margin-bottom: 24px;
+  max-width: 40ch;
+}
